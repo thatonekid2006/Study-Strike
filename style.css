@@ -1,0 +1,31 @@
+
+:root{
+  --bg:#0b1020; --card:#111a33; --text:#e9f0ff; --muted:#9fb3ff;
+  --accent:#5eead4; --accent2:#8b5cf6; --danger:#f87171; --ok:#34d399;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 10% 20%, #0f1a3b, var(--bg));color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;line-height:1.5}
+.site-header{padding:24px 16px;text-align:center;background:linear-gradient(180deg, rgba(255,255,255,.06), transparent)}
+.site-header.small{padding:12px 16px}
+.site-header h1{margin:8px 0 0}
+.site-header p{color:var(--muted)}
+.site-header nav{margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.site-header nav a{color:var(--text);padding:8px 12px;border:1px solid rgba(255,255,255,.15);border-radius:14px;text-decoration:none}
+.site-header nav a.cta{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#081425;border:none}
+.container{max-width:960px;margin:0 auto;padding:16px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:16px;margin:16px 0;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.button{display:inline-block;margin:6px 8px 0 0;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.08);color:var(--text);text-decoration:none;border:1px solid rgba(255,255,255,.15)}
+.button.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#081425;border:none}
+.back{color:var(--text);text-decoration:none}
+.flashcard{display:flex;flex-direction:column;gap:12px}
+.fc-body{min-height:220px;border:1px dashed rgba(255,255,255,.2);border-radius:16px;padding:16px;cursor:pointer}
+.fc-side.hidden{display:none}
+.fc-controls{display:flex;gap:8px;flex-wrap:wrap}
+.game-canvas{display:block;margin:12px auto;border-radius:16px;border:1px solid rgba(255,255,255,.2);background:#040814;image-rendering:pixelated}
+.hud{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin-top:8px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-card{background:var(--card);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:20px;max-width:440px}
+.site-footer{padding:24px 16px;text-align:center;color:var(--muted)}
+.instructions{color:var(--muted);font-size:.95rem}

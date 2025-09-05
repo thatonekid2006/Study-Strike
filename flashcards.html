@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flashcards — Study Arcade</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header small">
+  <a href="index.html" class="back">← Home</a>
+  <h1>Flashcards</h1>
+</header>
+<main class="container">
+  <div class="card flashcard">
+    <div id="fc-count"></div>
+    <div id="fc-body" class="fc-body" tabindex="0">
+      <div id="fc-question" class="fc-side"></div>
+      <div id="fc-answer" class="fc-side hidden"></div>
+    </div>
+    <div class="fc-controls">
+      <button id="prev">Prev</button>
+      <button id="flip">Flip</button>
+      <button id="next">Next</button>
+      <button id="star">★ Star</button>
+      <button id="shuffle">Shuffle</button>
+    </div>
+  </div>
+</main>
+<script src="utils.js"></script>
+<script src="flashcards.js"></script>
+</body>
+</html>

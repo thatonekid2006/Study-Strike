@@ -1,0 +1,374 @@
+[
+  {
+    "q": "What will be the result of operating an engine in extremely high temperatures using a lubricant recommended by the manufacturer for a much lower temperature?",
+    "a": "The oil pressure will be lower than normal."
+  },
+  {
+    "q": "If a full-flow oil filter is used on an aircraft engine, and the filter becomes completely clogged, what happens?",
+    "a": "The bypass valve will open and the oil pump will supply unfiltered oil to the engine."
+  },
+  {
+    "q": "Which type valve prevents oil from entering the main accessory case when the engine is not running?",
+    "a": "Check valve."
+  },
+  {
+    "q": "Why are fixed orifice nozzles used in the lubrication system of gas turbine engines?",
+    "a": "To provide a relatively constant oil flow to the main bearings at all engine speeds."
+  },
+  {
+    "q": "How are the piston pins of most aircraft engines lubricated?",
+    "a": "By oil which is sprayed or thrown by the master or connecting rods."
+  },
+  {
+    "q": "What is the source of most of the heat that is absorbed by the lubricating oil in a reciprocating engine?",
+    "a": "Pistons and cylinder walls."
+  },
+  {
+    "q": "What type of oil do most engine manufacturers recommend after new reciprocating engine break-in?",
+    "a": "Ashless-dispersant oil."
+  },
+  {
+    "q": "As a general rule, the mixture setting at or near takeoff power that provides the best cooling is:",
+    "a": "Full rich."
+  },
+  {
+    "q": "In a jet engine using a fuel-oil heat exchanger, the oil temperature is controlled by a thermostatic valve that regulates the flow of:",
+    "a": "Oil through the heat exchanger."
+  },
+  {
+    "q": "The type of oil pumps most commonly used on turbine engines are classified as:",
+    "a": "Positive displacement."
+  },
+  {
+    "q": "As an aid to cold-weather starting, the oil dilution system thins the oil with:",
+    "a": "Gasoline."
+  },
+  {
+    "q": "The purpose of a relief valve installed in the tank venting system of a turbine oil tank is to:",
+    "a": "Prevent oil pump cavitation by maintaining a constant pressure on the oil pump inlet."
+  },
+  {
+    "q": "At cruise RPM, some oil will flow through the relief valve of a gear type engine oil pump. This is normal as the relief valve is set at a pressure which is:",
+    "a": "Lower than the pump’s maximum pressure capability."
+  },
+  {
+    "q": "In order to relieve excessive pump pressure in an engine's internal oil system, most engines are equipped with a:",
+    "a": "Relief valve."
+  },
+  {
+    "q": "What would be the probable result if the oil system pressure relief valve should stick open on a turbine engine?",
+    "a": "Insufficient lubrication."
+  },
+  {
+    "q": "In a reciprocating engine, oil is directed from the pressure relief valve to the inlet side of the:",
+    "a": "Pressure pump."
+  },
+  {
+    "q": "What will happen to the return oil if the oil line between the scavenger pump and the oil cooler separates?",
+    "a": "The return oil will be pumped overboard."
+  },
+  {
+    "q": "The basic oil pressure relief valve setting for a newly overhauled engine is made:",
+    "a": "In the overhaul shop."
+  },
+  {
+    "q": "In an axial-flow turbine engine, compressor bleed air is sometimes used to aid in cooling the:",
+    "a": "Turbine, vanes, blades, and bearings."
+  },
+  {
+    "q": "Manufacturers normally require turbine engine oil servicing within a short time after engine shutdown primarily to:",
+    "a": "Prevent overservicing."
+  },
+  {
+    "q": "How is the oil collected by the piston oil ring returned to the crankcase?",
+    "a": "Through holes drilled in the piston oil ring groove."
+  },
+  {
+    "q": "What is the purpose of the last chance oil filters?",
+    "a": "To filter the oil immediately before it enters the main bearings."
+  },
+  {
+    "q": "Oil picks up the most heat from which turbine engine components?",
+    "a": "Turbine bearings."
+  },
+  {
+    "q": "The purpose of the flow control valve in a reciprocating engine oil system is to:",
+    "a": "Direct oil through or around the oil cooler."
+  },
+  {
+    "q": "Which has the greater effect on the viscosity of lubricating oil?",
+    "a": "Temperature."
+  },
+  {
+    "q": "Under which condition is the oil cooler flow control valve open on a reciprocating engine?",
+    "a": "When the temperature of the oil returning from the engine is too high."
+  },
+  {
+    "q": "Which factor helps determine the proper grade of oil to use in a particular engine?",
+    "a": "Operating speeds of bearings."
+  },
+  {
+    "q": "If all other requirements can be met, what type of oil should be used to achieve theoretically perfect engine lubrication?",
+    "a": "The thinnest oil that will stay in place and maintain a reasonable film strength."
+  },
+  {
+    "q": "The oil used in reciprocating engines has a relatively high viscosity due to:",
+    "a": "Large clearances and high operating temperatures."
+  },
+  {
+    "q": "Some larger reciprocating engines use a compensating oil pressure relief valve to:",
+    "a": "Provide high oil pressure when cold and automatically lower pressure when warm."
+  },
+  {
+    "q": "What advantage do mineral base lubricants have over vegetable oil base lubricants when used in aircraft engines?",
+    "a": "Chemical stability."
+  },
+  {
+    "q": "What type of oil system is found on turbine engines?",
+    "a": "Dry sump, pressure, and spray."
+  },
+  {
+    "q": "Which characteristic is desirable in turbine engine oil?",
+    "a": "High flash point."
+  },
+  {
+    "q": "An oil tank having a capacity of 5 gallons must have an expansion space of:",
+    "a": "2 quarts."
+  },
+  {
+    "q": "A drop in oil pressure may be caused by:",
+    "a": "Foreign material under the relief valve."
+  },
+  {
+    "q": "On a dry sump recip engine, the engine oil temperature regulator is usually located between:",
+    "a": "The scavenger pump outlet and the oil storage tank."
+  },
+  {
+    "q": "Low oil pressure can be detrimental; however, high oil pressure:",
+    "a": "Should be limited to the engine manufacturer's recommendations."
+  },
+  {
+    "q": "Where is the oil temperature bulb located on a dry sump reciprocating engine?",
+    "a": "Oil inlet line."
+  },
+  {
+    "q": "How are the teeth of the gears in the accessory section of an engine normally lubricated?",
+    "a": "By splashed or sprayed oil."
+  },
+  {
+    "q": "Lubricating oils with high viscosity index rating are oils:",
+    "a": "In which viscosity does not vary much with temperature change."
+  },
+  {
+    "q": "The main oil filters strain the oil at which point in the system?",
+    "a": "Just as it leaves the pressure pump."
+  },
+  {
+    "q": "Lube system last chance filters in turbine engines are usually cleaned:",
+    "a": "During overhaul."
+  },
+  {
+    "q": "The recommended aircraft engine lubricants are:",
+    "a": "Mineral or synthetic based."
+  },
+  {
+    "q": "Where are sludge chambers, when used, usually located?",
+    "a": "In the crankshaft throws."
+  },
+  {
+    "q": "If the oil in the oil cooler core and annular jacket becomes congealed, what unit prevents damage to the cooler?",
+    "a": "Surge protection valve."
+  },
+  {
+    "q": "Primary purpose of the oil breather pressurization system on turbine engines?",
+    "a": "Provides proper oil spray pattern from main bearing oil jets."
+  },
+  {
+    "q": "Primary source of oil contamination in a normally operating reciprocating engine is:",
+    "a": "Combustion deposits from blow-by and oil migration on cylinder walls."
+  },
+  {
+    "q": "An oil separator is generally associated with which of the following?",
+    "a": "Engine-driven vacuum pump."
+  },
+  {
+    "q": "What determines the minimum particle size filtered by a Cuno-type filter?",
+    "a": "The spacer thickness."
+  },
+  {
+    "q": "An engine lubrication system pressure relief valve is usually located between the:",
+    "a": "Pump and the internal oil system."
+  },
+  {
+    "q": "Oil tank fillers on reciprocating engines are marked with the word:",
+    "a": "“OIL” in accordance with 14 CFR part 43."
+  },
+  {
+    "q": "Purpose of directing bleed air to the outer turbine case on some engines:",
+    "a": "Provide optimum turbine blade tip clearance by controlling thermal expansion."
+  },
+  {
+    "q": "Which factor has the least effect on oil consumption of a specific engine?",
+    "a": "Mechanical efficiency."
+  },
+  {
+    "q": "High tooth pressures and high rubbing velocities, such as with spur-type gears, require:",
+    "a": "An EP (extreme pressure) lubricant."
+  },
+  {
+    "q": "The pumping capacity of the scavenger pump in a dry sump lubrication system:",
+    "a": "Is greater than the capacity of the oil supply pump."
+  },
+  {
+    "q": "Cylinder walls are usually lubricated by:",
+    "a": "Splashed or sprayed oil."
+  },
+  {
+    "q": "Upon what quality is viscosity index based?",
+    "a": "Rate of change in viscosity with temperature change."
+  },
+  {
+    "q": "Purpose of a dwell chamber in a turbine engine oil tank:",
+    "a": "Separation of entrained air from scavenged oil."
+  },
+  {
+    "q": "The viscosity of a liquid is a measure of its:",
+    "a": "Resistance to flow."
+  },
+  {
+    "q": "Ferrous-metal particles bridging a magnetic chip detector cause indication by:",
+    "a": "Bridging the gap between center and ground electrodes."
+  },
+  {
+    "q": "In addition to lubricating, engine oil performs what functions?",
+    "a": "Cools, cleans, seals, protects against corrosion, and cushions loads."
+  },
+  {
+    "q": "The time in seconds for 60 cc of oil to flow through an orifice at a specific temperature measures:",
+    "a": "Viscosity."
+  },
+  {
+    "q": "(1) Wet sump systems are most commonly used in gas turbine engines. (2) Most turbine oil tanks are slightly pressurized for positive flow. Which is true?",
+    "a": "Only statement 2 is true."
+  },
+  {
+    "q": "Primary purpose of the hopper in some dry sump oil tanks:",
+    "a": "Reduce time required to warm the oil to operating temperature."
+  },
+  {
+    "q": "Primary purpose of the oil-to-fuel heat exchanger?",
+    "a": "Cool the oil (and/or warm the fuel)."
+  },
+  {
+    "q": "Which bearing types must be continuously lubricated by pressure oil?",
+    "a": "Plain bearings."
+  },
+  {
+    "q": "Primary purpose of changing engine oil at predetermined periods?",
+    "a": "Oil becomes contaminated with moisture, acids, and suspended solids."
+  },
+  {
+    "q": "After a welded repair to a pressurized turbine oil tank, pressure check to:",
+    "a": "Not less than 5 PSI plus the tank’s maximum operating pressure."
+  },
+  {
+    "q": "What unit is adjusted to maintain desired system pressure?",
+    "a": "Oil pressure relief valve."
+  },
+  {
+    "q": "According to FAR, oil tank fillers on turbine engines must be marked with:",
+    "a": "“OIL”."
+  },
+  {
+    "q": "Purpose of the oil-dampened main bearing in some turbines:",
+    "a": "Provide an oil film to reduce vibration and allow slight misalignment."
+  },
+  {
+    "q": "What prevents pressure within the lube oil tank from rising above or falling below ambient?",
+    "a": "Oil tank vent."
+  },
+  {
+    "q": "What type of oil do most manufacturers recommend for new recip engine break-in?",
+    "a": "Straight mineral oil."
+  },
+  {
+    "q": "What will result if an oil filter becomes completely blocked?",
+    "a": "Oil will bypass the filter and continue to flow (normal rate) through the system."
+  },
+  {
+    "q": "(1) Gas turbine and reciprocating engine oils can be mixed. (2) Most gas turbine engine oils are synthetic. Which is true?",
+    "a": "Only statement 2 is true."
+  },
+  {
+    "q": "Excessive oil is prevented from accumulating on cylinder walls by:",
+    "a": "Oil control rings on the pistons."
+  },
+  {
+    "q": "The valve assemblies of opposed recip engines are lubricated by means of a:",
+    "a": "Pressure system."
+  },
+  {
+    "q": "Why is expansion space required in an engine oil supply tank?",
+    "a": "For oil expansion and foam collection."
+  },
+  {
+    "q": "In a recip engine oil system, the temperature bulb senses temperature:",
+    "a": "After the oil has passed through the oil cooler."
+  },
+  {
+    "q": "Compared to recip engine oils, turbine oils:",
+    "a": "Have less tendency to produce lacquer or coke."
+  },
+  {
+    "q": "Specific gravity compares the weight of a substance to an equal volume of:",
+    "a": "Distilled water at a specific temperature."
+  },
+  {
+    "q": "When will the oil cooler automatic bypass valve be open the greatest amount?",
+    "a": "When engine oil is below normal operating temperature."
+  },
+  {
+    "q": "Which component is never located between the pressure pump and the engine pressure system?",
+    "a": "Fuel line for oil dilution system."
+  },
+  {
+    "q": "(1) Fuel may be used to cool oil in gas turbine engines. (2) Ram air may be used to cool oil. Which is true?",
+    "a": "Both are true."
+  },
+  {
+    "q": "Why is a dry sump recip engine oil tank equipped with a vent line?",
+    "a": "To prevent pressure buildup in the oil tank."
+  },
+  {
+    "q": "Where is the oil of a dry sump recip engine exposed to the temp control valve sensing unit?",
+    "a": "Oil cooler inlet."
+  },
+  {
+    "q": "The vent line connecting the oil supply tank and the engine permits:",
+    "a": "The oil tank to be vented through the normal engine vent."
+  },
+  {
+    "q": "Function of the fuel-oil heat exchanger on a turbojet engine?",
+    "a": "Increases fuel temperature (and cools the oil)."
+  },
+  {
+    "q": "A small amount of fuzzy particles or gray metallic paste on a turbine engine chip detector is:",
+    "a": "Considered normal wear."
+  },
+  {
+    "q": "A turbine engine dry sump lube system of self-contained, high-pressure design consists of:",
+    "a": "Pressure, breather, and scavenge subsystems."
+  },
+  {
+    "q": "Purpose of the check valve in a dry sump lubrication system?",
+    "a": "Prevent oil from seeping into the crankcase during inoperative periods."
+  },
+  {
+    "q": "Oil accumulation in the cylinders of an inverted in-line engine and in the lower cylinders of a radial engine is reduced by:",
+    "a": "Extended cylinder skirts."
+  },
+  {
+    "q": "To maintain constant oil pressure as clearances increase with wear, the supply pump output:",
+    "a": "Remains relatively constant (at a given RPM) with less oil returned by the relief valve."
+  }
+]
